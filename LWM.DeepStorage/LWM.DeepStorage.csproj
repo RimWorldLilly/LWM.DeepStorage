@@ -1,0 +1,108 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{6B12B8A6-7EDF-4248-B4A3-72CE077DB6F3}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>LWM.DeepStorage</RootNamespace>
+    <AssemblyName>LWM.DeepStorage</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="0Harmony" />
+    <Reference Include="0MultiplayerAPI" />
+    <Reference Include="Assembly-CSharp" />
+    <Reference Include="IHoldMultipleThings" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml" />
+    <Reference Include="UnityEngine.CoreModule" />
+    <Reference Include="UnityEngine.IMGUIModule" />
+    <Reference Include="UnityEngine.InputLegacyModule" />
+    <Reference Include="UnityEngine.TextRenderingModule" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Add_DSU_GUI_Overlay.cs" />
+    <Compile Include="Cleanup_For_DeepStorage_Thing_At_DeSpawn.cs" />
+    <Compile Include="CompDeepStorage.cs" />
+    <Compile Include="DeepStorageMod.cs" />
+    <Compile Include="DefChangeTracker.cs" />
+    <Compile Include="Dialog_CompSettings.cs" />
+    <Compile Include="Dialog_CompSettingsMaybe.cs" />
+    <Compile Include="Dialog_DS_Settings.cs" />
+    <Compile Include="DisplayHelperFunctions.cs" />
+    <Compile Include="DSStorageGroupUtility.cs" />
+    <Compile Include="Ensure_Top_Item_In_DSU_Draws_Correctly.cs" />
+    <Compile Include="Fix_RSA_Incompatibilit_NoStorageBlockersIn.cs" />
+    <Compile Include="GuiOverlayType.cs" />
+    <Compile Include="ITab_DeepStorage_Inventory.cs" />
+    <Compile Include="ITab_Inventory_HeaderUtil.cs" />
+    <Compile Include="MapComponentDS.cs" />
+    <Compile Include="ModInit.cs" />
+    <Compile Include="PatchDisplay_Notify_ReceivedThing.cs" />
+    <Compile Include="PatchDisplay_SectionLayer_Things_Regenerate.cs" />
+    <Compile Include="PatchDisplay_SpawnSetup.cs" />
+    <Compile Include="PatchMessage.cs" />
+    <Compile Include="Patch_AddHumanlikeOrders.cs" />
+    <Compile Include="Patch_Blueprint_Storage_Destroy.cs" />
+    <Compile Include="Patch_Blueprint_storage_GetGizmos.cs" />
+    <Compile Include="Patch_Blueprint_Storage_MakeSolidThing.cs" />
+    <Compile Include="Patch_Building_DeSpawn_For_Building_Storage.cs" />
+    <Compile Include="Patch_Building_MaxItemsInCell.cs" />
+    <Compile Include="Patch_Building_Storage_Gizmos.cs" />
+    <Compile Include="Patch_Building_Storage_Notify_LostThing.cs" />
+    <Compile Include="Patch_Building_Storage_Notify_ReceivedThing.cs" />
+    <Compile Include="Patch_Building_Storage_SpaceRemainingFor.cs" />
+    <Compile Include="Patch_FloatMenuMakerMap.cs" />
+    <Compile Include="Patch_Frame_CompleteConstruction.cs" />
+    <Compile Include="Patch_GenPlace_TryPlaceDirect.cs" />
+    <Compile Include="Patch_GenSpawn_Spawn.cs" />
+    <Compile Include="Patch_GenThing_ItemCenterAt.cs" />
+    <Compile Include="Patch_Graphic_Print.cs" />
+    <Compile Include="Patch_HandleMapClicks.cs" />
+    <Compile Include="Patch_HaulAIUtility_HaulToCellStorageJob.cs" />
+    <Compile Include="Patch_HaulToCellStorageJob.cs" />
+    <Compile Include="Patch_IsGoodStoreCell.cs" />
+    <Compile Include="Patch_IsSaveCompressible.cs" />
+    <Compile Include="Patch_ListerHaulablesTick.cs" />
+    <Compile Include="Patch_NoStorageBlockersIn.cs" />
+    <Compile Include="Patch_NoStorageBlockersInXXX.cs" />
+    <Compile Include="Patch_PlaceHauledThingInCell_Toil.cs" />
+    <Compile Include="Patch_StartCarryThing_Delegate.cs" />
+    <Compile Include="Patch_StorageGroupUtility_SetStorageGroup.cs" />
+    <Compile Include="Patch_TantrumMentalStateUtility_CanSmash.cs" />
+    <Compile Include="Patch_Thing_set_Position.cs" />
+    <Compile Include="Patch_Thing_SplitOff.cs" />
+    <Compile Include="Patch_TryFindBestBetterStoreCellFor.cs" />
+    <Compile Include="Patch_TryPlaceDirect.cs" />
+    <Compile Include="Properties.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Settings.cs" />
+    <Compile Include="Utils.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
