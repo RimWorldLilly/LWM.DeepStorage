@@ -1,0 +1,4 @@
+2026-12-25
+- [라이선스/출처] LWM's Deep Storage 원작자 Little White Mouse와 upstream 출처 명시
+- [라이선스] 원작 GPLv3 전문을 루트 LICENSE에 보존하고 파생 소스의 GPLv3 적용을 명확히 함
+- [문서] 소스 프로젝트 README 추가. 별도 About 폴더가 없는 소스 저장소이므로 About.xml은 생성하지 않음
